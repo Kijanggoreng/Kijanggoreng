@@ -1,0 +1,37 @@
+Kijanggoreng GitHub Profile
+Copyright 2026 Kijanggoreng
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+What the license covers
+-----------------------
+The README text, the original SVG artwork and layout (assets/banner), the
+documentation (docs/, AGENTS.md, CLAUDE.md, CHANGELOG.md) written for this
+repository.
+
+Third-party material
+--------------------
+The items below keep their own licenses. They are not relicensed and no
+ownership is claimed over them.
+
+| Item | Where | License | Source |
+|---|---|---|---|
+| Simple Icons v16.41.0 (php, javascript, kotlin, android, docker, githubactions, git) | assets/icons/ | CC0 1.0 Universal | https://github.com/simple-icons/simple-icons |
+| segno (tool used once to generate the QR code) | assets/qr/ | BSD-3-Clause | https://github.com/heuer/segno |
+
+The icon artwork is CC0, but each logo is a trademark of its owner. The icons
+are used only to indicate which technologies appear in my public projects.
+
+No fonts are embedded. The banner uses the viewer's system font stacks.
+
+Trademarks
+----------
+Claude, Anthropic, OpenAI, GPT, Astra, Minecraft, Android, PHP, Kotlin, Docker,
+GitHub and Git are names or trademarks of their respective owners. They are
+mentioned only to describe tools or platforms used. There is no affiliation
+with, or endorsement by, any of them.
+
+Note
+----
+Apache 2.0 does not restrict how people use this work. The author's stance on
+POKER-PHP (play money only) is stated in the README and in that repository.
