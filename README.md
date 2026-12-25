@@ -31,6 +31,8 @@ These are the directions I work in. They are not a list of credentials. What I c
 <p>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/php-dark.svg"><img src="assets/icons/php-light.svg" alt="PHP" title="PHP" width="36" height="36"></picture>&nbsp;&nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/javascript-dark.svg"><img src="assets/icons/javascript-light.svg" alt="JavaScript" title="JavaScript" width="36" height="36"></picture>&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/cplusplus-dark.svg"><img src="assets/icons/cplusplus-light.svg" alt="C++" title="C++" width="36" height="36"></picture>&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/go-dark.svg"><img src="assets/icons/go-light.svg" alt="Go" title="Go" width="36" height="36"></picture>&nbsp;&nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/kotlin-dark.svg"><img src="assets/icons/kotlin-light.svg" alt="Kotlin" title="Kotlin" width="36" height="36"></picture>&nbsp;&nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/android-dark.svg"><img src="assets/icons/android-light.svg" alt="Android" title="Android" width="36" height="36"></picture>&nbsp;&nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/docker-dark.svg"><img src="assets/icons/docker-light.svg" alt="Docker" title="Docker" width="36" height="36"></picture>&nbsp;&nbsp;
@@ -38,12 +40,14 @@ These are the directions I work in. They are not a list of credentials. What I c
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/git-dark.svg"><img src="assets/icons/git-light.svg" alt="Git" title="Git" width="36" height="36"></picture>&nbsp;&nbsp;
 </p>
 
-PHP, JavaScript, Kotlin, Android, Docker, GitHub Actions and Git. This list comes from the code in my public repositories.
+PHP, JavaScript, C++, Go, Kotlin, Android, Docker, GitHub Actions and Git. This list comes from the code in my public repositories.
 
 ## Selected projects
 
 | Project | What it is |
 |---|---|
+| [ChessAna](https://github.com/Kijanggoreng/ChessAna) | Offline chess game review powered by Stockfish, with a coach, opening explorer and game database. PHP and a C++17 core. No account, no cloud. |
+| [ChessAna-Android](https://github.com/Kijanggoreng/ChessAna-Android) | ChessAna as an Android app. Kotlin, a small Go backend, the C++ core and Stockfish, all on the phone. |
 | [POKER-PHP](https://github.com/Kijanggoreng/POKER-PHP) | Texas Hold'em in PHP and vanilla JavaScript. 14 AI opponents, ten difficulty levels, a coach, installable as a PWA. **Play money only.** It has no real-money features, and I reject using it for illegal gambling. |
 | [Porpezite](https://github.com/Kijanggoreng/Porpezite) | A performance resource pack for Minecraft Bedrock Edition. Three builds, four modes, no gameplay changes. Not an official Minecraft product. |
 | [AutoStep](https://github.com/Kijanggoreng/AutoStep) | A macro and auto-clicker for Android, written in Kotlin. Records and replays taps, swipes and key presses. No root, no ads, no internet permission. |

@@ -16,7 +16,7 @@ ownership is claimed over them.
 
 | Item | Where | License | Source |
 |---|---|---|---|
-| Simple Icons v16.41.0 (php, javascript, kotlin, android, docker, githubactions, git) | assets/icons/ | CC0 1.0 Universal | https://github.com/simple-icons/simple-icons |
+| Simple Icons v16.41.0 (php, javascript, cplusplus, go, kotlin, android, docker, githubactions, git) | assets/icons/ | CC0 1.0 Universal | https://github.com/simple-icons/simple-icons |
 | segno (tool used once to generate the QR code) | assets/qr/ | BSD-3-Clause | https://github.com/heuer/segno |
 
 The icon artwork is CC0, but each logo is a trademark of its owner. The icons
@@ -26,8 +26,8 @@ No fonts are embedded. The banner uses the viewer's system font stacks.
 
 Trademarks
 ----------
-Claude, Anthropic, OpenAI, GPT, Astra, Minecraft, Android, PHP, Kotlin, Docker,
-GitHub and Git are names or trademarks of their respective owners. They are
+Claude, Anthropic, OpenAI, GPT, Astra, Minecraft, Android, PHP, JavaScript, C++, Go, Kotlin, Docker,
+GitHub, Git, Stockfish, Lichess and Chess.com are names or trademarks of their respective owners. They are
 mentioned only to describe tools or platforms used. There is no affiliation
 with, or endorsement by, any of them.
 
